@@ -1,0 +1,417 @@
+[INFO] Scanning for projects...
+[INFO] Loaded 24447 auto-discovered prefixes for remote repository central (prefixes-central.txt)
+[INFO] 
+[INFO] ----------------------< com.example:bank-account >----------------------
+[INFO] Building  0.0.1-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- resources:3.5.0:resources (default-resources) @ bank-account ---
+[INFO] Copying 1 resource from src\main\resources to target\classes
+[INFO] Copying 0 resource from src\main\resources to target\classes
+[INFO] 
+[INFO] --- compiler:3.15.0:compile (default-compile) @ bank-account ---
+[INFO] Loaded 64 auto-discovered prefixes for remote repository apache.snapshots (prefixes-apache.snapshots.txt)
+[INFO] Recompiling the module because of changed source code.
+[INFO] Compiling 37 source files with javac [debug parameters release 25] to target\classes
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by lombok.permit.Permit
+WARNING: Please consider reporting this to the maintainers of class lombok.permit.Permit
+WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+[INFO] 
+[INFO] --- resources:3.5.0:testResources (default-testResources) @ bank-account ---
+[INFO] skip non existing resourceDirectory C:\Users\Admin\Downloads\bank-account\src\test\resources
+[INFO] 
+[INFO] --- compiler:3.15.0:testCompile (default-testCompile) @ bank-account ---
+[INFO] Recompiling the module because of changed dependency.
+[INFO] Compiling 5 source files with javac [debug parameters release 25] to target\test-classes
+[INFO] 
+[INFO] --- surefire:3.5.6:test (default-test) @ bank-account ---
+[INFO] Using auto detected provider org.apache.maven.surefire.junitplatform.JUnitPlatformProvider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running com.example.bank_account.TaiKhoanEntityGiaoDichRepositoryTest
+17:17:35.775 [main] INFO org.springframework.test.context.support.AnnotationConfigContextLoaderUtils -- Could not detect default configuration classes for test class [com.example.bank_account.TaiKhoanEntityGiaoDichRepositoryTest]: TaiKhoanEntityGiaoDichRepositoryTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+17:17:35.978 [main] INFO org.springframework.boot.test.context.SpringBootTestContextBootstrapper -- Found @SpringBootConfiguration com.example.bank_account.BankAccountApplication for test class com.example.bank_account.TaiKhoanEntityGiaoDichRepositoryTest
+17:17:36.179 [main] INFO org.springframework.test.context.support.AnnotationConfigContextLoaderUtils -- Could not detect default configuration classes for test class [com.example.bank_account.TaiKhoanEntityGiaoDichRepositoryTest]: TaiKhoanEntityGiaoDichRepositoryTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+17:17:36.181 [main] INFO org.springframework.boot.test.context.SpringBootTestContextBootstrapper -- Found @SpringBootConfiguration com.example.bank_account.BankAccountApplication for test class com.example.bank_account.TaiKhoanEntityGiaoDichRepositoryTest
+17:17:36.306 [main] INFO org.springframework.boot.devtools.restart.RestartApplicationListener -- Restart disabled due to context in which it is running
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v4.1.2)
+
+2026-11-11T17:17:36.653+07:00  INFO 23712 --- [bank-account] [           main] e.b.TaiKhoanEntityGiaoDichRepositoryTest : Starting TaiKhoanEntityGiaoDichRepositoryTest using Java 25.0.4.1 with PID 23712 (started by Admin in C:\Users\Admin\Downloads\bank-account)
+2026-11-11T17:17:36.655+07:00  INFO 23712 --- [bank-account] [           main] e.b.TaiKhoanEntityGiaoDichRepositoryTest : No active profile set, falling back to 1 default profile: "default"
+2026-11-11T17:17:37.606+07:00  INFO 23712 --- [bank-account] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-11-11T17:17:37.703+07:00  INFO 23712 --- [bank-account] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 83 ms. Found 3 JPA repository interfaces.
+2026-11-11T17:17:38.459+07:00  INFO 23712 --- [bank-account] [           main] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-11-11T17:17:38.570+07:00  INFO 23712 --- [bank-account] [           main] org.hibernate.orm.core                   : HHH000001: Hibernate ORM core version 7.4.13.Final
+2026-11-11T17:17:39.475+07:00  INFO 23712 --- [bank-account] [           main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-11-11T17:17:39.542+07:00  INFO 23712 --- [bank-account] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-11-11T17:17:40.148+07:00  INFO 23712 --- [bank-account] [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection oracle.jdbc.driver.T4CConnection@63a72cc6
+2026-11-11T17:17:40.151+07:00  INFO 23712 --- [bank-account] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-11-11T17:17:40.509+07:00  WARN 23712 --- [bank-account] [           main] org.hibernate.orm.jdbc                   : HHH100123: Low default JDBC fetch size: 10 (consider setting 'hibernate.jdbc.fetch_size')
+2026-11-11T17:17:40.518+07:00  INFO 23712 --- [bank-account] [           main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:oracle:thin:@//localhost:1521/FREEPDB1]
+	Database driver: Oracle JDBC driver
+	Database dialect: OracleDialect
+	Database version: 23.26.3
+	Default catalog/schema: undefined/BANK
+	Autocommit mode: undefined/unknown
+	Isolation level: READ_COMMITTED [default READ_COMMITTED]
+	JDBC fetch size: 10
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-11-11T17:17:41.933+07:00  INFO 23712 --- [bank-account] [           main] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-11-11T17:17:42.112+07:00  INFO 23712 --- [bank-account] [           main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-11-11T17:17:42.208+07:00  INFO 23712 --- [bank-account] [           main] o.s.d.j.r.query.QueryEnhancerFactories   : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-11-11T17:17:43.360+07:00  WARN 23712 --- [bank-account] [           main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-11-11T17:17:43.930+07:00  INFO 23712 --- [bank-account] [           main] e.b.TaiKhoanEntityGiaoDichRepositoryTest : Started TaiKhoanEntityGiaoDichRepositoryTest in 7.643 seconds (process running for 9.278)
+Mockito is currently self-attaching to enable the inline-mock-maker. This will no longer work in future releases of the JDK. Please add Mockito as an agent to your build as described in Mockito's documentation: https://javadoc.io/doc/org.mockito/mockito-core/latest/org.mockito/org/mockito/Mockito.html#0.3
+Java HotSpot(TM) 64-Bit Server VM warning: Sharing is only supported for boot loader classes because bootstrap classpath has been appended
+WARNING: A Java agent has been loaded dynamically (C:\Users\Admin\.m2\repository\net\bytebuddy\byte-buddy-agent\1.18.15\byte-buddy-agent-1.18.15.jar)
+WARNING: If a serviceability tool is in use, please run with -XX:+EnableDynamicAgentLoading to hide this warning
+WARNING: If a serviceability tool is not in use, please run with -Djdk.instrument.traceUsage for more information
+WARNING: Dynamic loading of agents will be disallowed by default in a future release
+2026-11-11T17:17:44.357+07:00 DEBUG 23712 --- [bank-account] [           main] org.hibernate.SQL                        : select khach_hang_seq.nextval
+Hibernate: select khach_hang_seq.nextval
+2026-11-11T17:17:44.381+07:00 DEBUG 23712 --- [bank-account] [           main] org.hibernate.SQL                        : select tai_khoan_seq.nextval
+Hibernate: select tai_khoan_seq.nextval
+2026-11-11T17:17:44.499+07:00 DEBUG 23712 --- [bank-account] [           main] org.hibernate.SQL                        : insert into khach_hang (email,ho_ten,ma_kh) values (?,?,?)
+Hibernate: insert into khach_hang (email,ho_ten,ma_kh) values (?,?,?)
+2026-11-11T17:17:44.501+07:00 TRACE 23712 --- [bank-account] [           main] org.hibernate.orm.jdbc.bind              : binding parameter (1:VARCHAR) <- [test-c414b36d0f4645f998ee@example.com]
+2026-11-11T17:17:44.501+07:00 TRACE 23712 --- [bank-account] [           main] org.hibernate.orm.jdbc.bind              : binding parameter (2:VARCHAR) <- [Nguyen Van Test]
+2026-11-11T17:17:44.501+07:00 TRACE 23712 --- [bank-account] [           main] org.hibernate.orm.jdbc.bind              : binding parameter (3:BIGINT) <- [71]
+2026-11-11T17:17:44.509+07:00 DEBUG 23712 --- [bank-account] [           main] org.hibernate.SQL                        : insert into tai_khoan (ma_kh,so_du,so_tk,ma_tk) values (?,?,?,?)
+Hibernate: insert into tai_khoan (ma_kh,so_du,so_tk,ma_tk) values (?,?,?,?)
+2026-11-11T17:17:44.509+07:00 TRACE 23712 --- [bank-account] [           main] org.hibernate.orm.jdbc.bind              : binding parameter (1:BIGINT) <- [71]
+2026-11-11T17:17:44.510+07:00 TRACE 23712 --- [bank-account] [           main] org.hibernate.orm.jdbc.bind              : binding parameter (2:NUMERIC) <- [1000000.00]
+2026-11-11T17:17:44.511+07:00 TRACE 23712 --- [bank-account] [           main] org.hibernate.orm.jdbc.bind              : binding parameter (3:VARCHAR) <- [TKc414b36d0f4645f998ee]
+2026-11-11T17:17:44.511+07:00 TRACE 23712 --- [bank-account] [           main] org.hibernate.orm.jdbc.bind              : binding parameter (4:BIGINT) <- [33]
+2026-11-11T17:17:44.526+07:00 DEBUG 23712 --- [bank-account] [           main] org.hibernate.SQL                        : select tke1_0.ma_tk,tke1_0.ma_kh,tke1_0.so_du,tke1_0.so_tk from tai_khoan tke1_0 where tke1_0.ma_kh=?
+Hibernate: select tke1_0.ma_tk,tke1_0.ma_kh,tke1_0.so_du,tke1_0.so_tk from tai_khoan tke1_0 where tke1_0.ma_kh=?
+2026-11-11T17:17:44.528+07:00 TRACE 23712 --- [bank-account] [           main] org.hibernate.orm.jdbc.bind              : binding parameter (1:BIGINT) <- [71]
+2026-11-11T17:17:44.562+07:00 DEBUG 23712 --- [bank-account] [           main] org.hibernate.SQL                        : select tke1_0.ma_tk from tai_khoan tke1_0 where tke1_0.so_tk=? fetch first ? rows only
+Hibernate: select tke1_0.ma_tk from tai_khoan tke1_0 where tke1_0.so_tk=? fetch first ? rows only
+2026-11-11T17:17:44.562+07:00 TRACE 23712 --- [bank-account] [           main] org.hibernate.orm.jdbc.bind              : binding parameter (1:VARCHAR) <- [TKc414b36d0f4645f998ee]
+2026-11-11T17:17:44.562+07:00 TRACE 23712 --- [bank-account] [           main] org.hibernate.orm.jdbc.bind              : binding parameter (2:INTEGER) <- [1]
+2026-11-11T17:17:44.569+07:00 DEBUG 23712 --- [bank-account] [           main] org.hibernate.SQL                        : select giao_dich_seq.nextval
+Hibernate: select giao_dich_seq.nextval
+2026-11-11T17:17:44.576+07:00 DEBUG 23712 --- [bank-account] [           main] org.hibernate.SQL                        : insert into giao_dich (loai_gd,so_tien,ma_tk_dich,ma_tk_nguon,thoi_gian,ma_gd) values (?,?,?,?,?,?)
+Hibernate: insert into giao_dich (loai_gd,so_tien,ma_tk_dich,ma_tk_nguon,thoi_gian,ma_gd) values (?,?,?,?,?,?)
+2026-11-11T17:17:44.576+07:00 TRACE 23712 --- [bank-account] [           main] org.hibernate.orm.jdbc.bind              : binding parameter (1:VARCHAR) <- [MO_TK]
+2026-11-11T17:17:44.577+07:00 TRACE 23712 --- [bank-account] [           main] org.hibernate.orm.jdbc.bind              : binding parameter (2:NUMERIC) <- [1000000.00]
+2026-11-11T17:17:44.577+07:00 TRACE 23712 --- [bank-account] [           main] org.hibernate.orm.jdbc.bind              : binding parameter (3:BIGINT) <- [33]
+2026-11-11T17:17:44.577+07:00 TRACE 23712 --- [bank-account] [           main] org.hibernate.orm.jdbc.bind              : binding parameter (4:BIGINT) <- [null]
+2026-11-11T17:17:44.577+07:00 TRACE 23712 --- [bank-account] [           main] org.hibernate.orm.jdbc.bind              : binding parameter (5:TIMESTAMP) <- [2026-11-11T17:17:44.569904200]
+2026-11-11T17:17:44.578+07:00 TRACE 23712 --- [bank-account] [           main] org.hibernate.orm.jdbc.bind              : binding parameter (6:BIGINT) <- [26]
+2026-11-11T17:17:44.581+07:00 DEBUG 23712 --- [bank-account] [           main] org.hibernate.SQL                        : select gde1_0.ma_gd,gde1_0.loai_gd,gde1_0.so_tien,gde1_0.ma_tk_dich,gde1_0.ma_tk_nguon,gde1_0.thoi_gian from giao_dich gde1_0 where gde1_0.ma_tk_dich=? order by gde1_0.thoi_gian desc
+Hibernate: select gde1_0.ma_gd,gde1_0.loai_gd,gde1_0.so_tien,gde1_0.ma_tk_dich,gde1_0.ma_tk_nguon,gde1_0.thoi_gian from giao_dich gde1_0 where gde1_0.ma_tk_dich=? order by gde1_0.thoi_gian desc
+2026-11-11T17:17:44.582+07:00 TRACE 23712 --- [bank-account] [           main] org.hibernate.orm.jdbc.bind              : binding parameter (1:BIGINT) <- [33]
+2026-11-11T17:17:44.618+07:00 DEBUG 23712 --- [bank-account] [           main] org.hibernate.SQL                        : select khach_hang_seq.nextval
+Hibernate: select khach_hang_seq.nextval
+2026-11-11T17:17:44.620+07:00 DEBUG 23712 --- [bank-account] [           main] org.hibernate.SQL                        : select tai_khoan_seq.nextval
+Hibernate: select tai_khoan_seq.nextval
+2026-11-11T17:17:44.622+07:00 DEBUG 23712 --- [bank-account] [           main] org.hibernate.SQL                        : insert into khach_hang (email,ho_ten,ma_kh) values (?,?,?)
+Hibernate: insert into khach_hang (email,ho_ten,ma_kh) values (?,?,?)
+2026-11-11T17:17:44.623+07:00 TRACE 23712 --- [bank-account] [           main] org.hibernate.orm.jdbc.bind              : binding parameter (1:VARCHAR) <- [jpql-4cfa1eb4@example.com]
+2026-11-11T17:17:44.623+07:00 TRACE 23712 --- [bank-account] [           main] org.hibernate.orm.jdbc.bind              : binding parameter (2:VARCHAR) <- [Nguyen Van JPQL]
+2026-11-11T17:17:44.624+07:00 TRACE 23712 --- [bank-account] [           main] org.hibernate.orm.jdbc.bind              : binding parameter (3:BIGINT) <- [72]
+2026-11-11T17:17:44.626+07:00 DEBUG 23712 --- [bank-account] [           main] org.hibernate.SQL                        : insert into tai_khoan (ma_kh,so_du,so_tk,ma_tk) values (?,?,?,?)
+Hibernate: insert into tai_khoan (ma_kh,so_du,so_tk,ma_tk) values (?,?,?,?)
+2026-11-11T17:17:44.626+07:00 TRACE 23712 --- [bank-account] [           main] org.hibernate.orm.jdbc.bind              : binding parameter (1:BIGINT) <- [72]
+2026-11-11T17:17:44.626+07:00 TRACE 23712 --- [bank-account] [           main] org.hibernate.orm.jdbc.bind              : binding parameter (2:NUMERIC) <- [500000.00]
+2026-11-11T17:17:44.626+07:00 TRACE 23712 --- [bank-account] [           main] org.hibernate.orm.jdbc.bind              : binding parameter (3:VARCHAR) <- [TK4cfa1eb4]
+2026-11-11T17:17:44.626+07:00 TRACE 23712 --- [bank-account] [           main] org.hibernate.orm.jdbc.bind              : binding parameter (4:BIGINT) <- [34]
+2026-11-11T17:17:44.643+07:00 DEBUG 23712 --- [bank-account] [           main] org.hibernate.SQL                        : select tke1_0.ma_tk,tke1_0.ma_kh,khe1_0.ma_kh,khe1_0.email,khe1_0.ho_ten,tke1_0.so_du,tke1_0.so_tk from tai_khoan tke1_0 join khach_hang khe1_0 on khe1_0.ma_kh=tke1_0.ma_kh where tke1_0.ma_tk=?
+Hibernate: select tke1_0.ma_tk,tke1_0.ma_kh,khe1_0.ma_kh,khe1_0.email,khe1_0.ho_ten,tke1_0.so_du,tke1_0.so_tk from tai_khoan tke1_0 join khach_hang khe1_0 on khe1_0.ma_kh=tke1_0.ma_kh where tke1_0.ma_tk=?
+2026-11-11T17:17:44.643+07:00 TRACE 23712 --- [bank-account] [           main] org.hibernate.orm.jdbc.bind              : binding parameter (1:BIGINT) <- [34]
+2026-11-11T17:17:44.670+07:00 DEBUG 23712 --- [bank-account] [           main] org.hibernate.SQL                        : select khach_hang_seq.nextval
+Hibernate: select khach_hang_seq.nextval
+2026-11-11T17:17:44.672+07:00 DEBUG 23712 --- [bank-account] [           main] org.hibernate.SQL                        : select tai_khoan_seq.nextval
+Hibernate: select tai_khoan_seq.nextval
+2026-11-11T17:17:44.674+07:00 DEBUG 23712 --- [bank-account] [           main] org.hibernate.SQL                        : select tai_khoan_seq.nextval
+Hibernate: select tai_khoan_seq.nextval
+2026-11-11T17:17:44.674+07:00 DEBUG 23712 --- [bank-account] [           main] org.hibernate.SQL                        : select tai_khoan_seq.nextval
+Hibernate: select tai_khoan_seq.nextval
+2026-11-11T17:17:44.677+07:00 DEBUG 23712 --- [bank-account] [           main] org.hibernate.SQL                        : select tai_khoan_seq.nextval
+Hibernate: select tai_khoan_seq.nextval
+2026-11-11T17:17:44.677+07:00 DEBUG 23712 --- [bank-account] [           main] org.hibernate.SQL                        : select tai_khoan_seq.nextval
+Hibernate: select tai_khoan_seq.nextval
+2026-11-11T17:17:44.684+07:00 DEBUG 23712 --- [bank-account] [           main] org.hibernate.SQL                        : insert into khach_hang (email,ho_ten,ma_kh) values (?,?,?)
+Hibernate: insert into khach_hang (email,ho_ten,ma_kh) values (?,?,?)
+2026-11-11T17:17:44.684+07:00 TRACE 23712 --- [bank-account] [           main] org.hibernate.orm.jdbc.bind              : binding parameter (1:VARCHAR) <- [page-5d568932@example.com]
+2026-11-11T17:17:44.684+07:00 TRACE 23712 --- [bank-account] [           main] org.hibernate.orm.jdbc.bind              : binding parameter (2:VARCHAR) <- [Nguyen Van Phan Trang]
+2026-11-11T17:17:44.684+07:00 TRACE 23712 --- [bank-account] [           main] org.hibernate.orm.jdbc.bind              : binding parameter (3:BIGINT) <- [73]
+2026-11-11T17:17:44.684+07:00 DEBUG 23712 --- [bank-account] [           main] org.hibernate.SQL                        : insert into tai_khoan (ma_kh,so_du,so_tk,ma_tk) values (?,?,?,?)
+Hibernate: insert into tai_khoan (ma_kh,so_du,so_tk,ma_tk) values (?,?,?,?)
+2026-11-11T17:17:44.684+07:00 TRACE 23712 --- [bank-account] [           main] org.hibernate.orm.jdbc.bind              : binding parameter (1:BIGINT) <- [73]
+2026-11-11T17:17:44.684+07:00 TRACE 23712 --- [bank-account] [           main] org.hibernate.orm.jdbc.bind              : binding parameter (2:NUMERIC) <- [100000]
+2026-11-11T17:17:44.684+07:00 TRACE 23712 --- [bank-account] [           main] org.hibernate.orm.jdbc.bind              : binding parameter (3:VARCHAR) <- [TK5d5689321]
+2026-11-11T17:17:44.684+07:00 TRACE 23712 --- [bank-account] [           main] org.hibernate.orm.jdbc.bind              : binding parameter (4:BIGINT) <- [35]
+2026-11-11T17:17:44.684+07:00 DEBUG 23712 --- [bank-account] [           main] org.hibernate.SQL                        : insert into tai_khoan (ma_kh,so_du,so_tk,ma_tk) values (?,?,?,?)
+Hibernate: insert into tai_khoan (ma_kh,so_du,so_tk,ma_tk) values (?,?,?,?)
+2026-11-11T17:17:44.684+07:00 TRACE 23712 --- [bank-account] [           main] org.hibernate.orm.jdbc.bind              : binding parameter (1:BIGINT) <- [73]
+2026-11-11T17:17:44.684+07:00 TRACE 23712 --- [bank-account] [           main] org.hibernate.orm.jdbc.bind              : binding parameter (2:NUMERIC) <- [200000]
+2026-11-11T17:17:44.684+07:00 TRACE 23712 --- [bank-account] [           main] org.hibernate.orm.jdbc.bind              : binding parameter (3:VARCHAR) <- [TK5d5689322]
+2026-11-11T17:17:44.684+07:00 TRACE 23712 --- [bank-account] [           main] org.hibernate.orm.jdbc.bind              : binding parameter (4:BIGINT) <- [36]
+2026-11-11T17:17:44.684+07:00 DEBUG 23712 --- [bank-account] [           main] org.hibernate.SQL                        : insert into tai_khoan (ma_kh,so_du,so_tk,ma_tk) values (?,?,?,?)
+Hibernate: insert into tai_khoan (ma_kh,so_du,so_tk,ma_tk) values (?,?,?,?)
+2026-11-11T17:17:44.684+07:00 TRACE 23712 --- [bank-account] [           main] org.hibernate.orm.jdbc.bind              : binding parameter (1:BIGINT) <- [73]
+2026-11-11T17:17:44.684+07:00 TRACE 23712 --- [bank-account] [           main] org.hibernate.orm.jdbc.bind              : binding parameter (2:NUMERIC) <- [300000]
+2026-11-11T17:17:44.684+07:00 TRACE 23712 --- [bank-account] [           main] org.hibernate.orm.jdbc.bind              : binding parameter (3:VARCHAR) <- [TK5d5689323]
+2026-11-11T17:17:44.684+07:00 TRACE 23712 --- [bank-account] [           main] org.hibernate.orm.jdbc.bind              : binding parameter (4:BIGINT) <- [37]
+2026-11-11T17:17:44.691+07:00 DEBUG 23712 --- [bank-account] [           main] org.hibernate.SQL                        : insert into tai_khoan (ma_kh,so_du,so_tk,ma_tk) values (?,?,?,?)
+Hibernate: insert into tai_khoan (ma_kh,so_du,so_tk,ma_tk) values (?,?,?,?)
+2026-11-11T17:17:44.691+07:00 TRACE 23712 --- [bank-account] [           main] org.hibernate.orm.jdbc.bind              : binding parameter (1:BIGINT) <- [73]
+2026-11-11T17:17:44.691+07:00 TRACE 23712 --- [bank-account] [           main] org.hibernate.orm.jdbc.bind              : binding parameter (2:NUMERIC) <- [400000]
+2026-11-11T17:17:44.691+07:00 TRACE 23712 --- [bank-account] [           main] org.hibernate.orm.jdbc.bind              : binding parameter (3:VARCHAR) <- [TK5d5689324]
+2026-11-11T17:17:44.691+07:00 TRACE 23712 --- [bank-account] [           main] org.hibernate.orm.jdbc.bind              : binding parameter (4:BIGINT) <- [38]
+2026-11-11T17:17:44.691+07:00 DEBUG 23712 --- [bank-account] [           main] org.hibernate.SQL                        : insert into tai_khoan (ma_kh,so_du,so_tk,ma_tk) values (?,?,?,?)
+Hibernate: insert into tai_khoan (ma_kh,so_du,so_tk,ma_tk) values (?,?,?,?)
+2026-11-11T17:17:44.691+07:00 TRACE 23712 --- [bank-account] [           main] org.hibernate.orm.jdbc.bind              : binding parameter (1:BIGINT) <- [73]
+2026-11-11T17:17:44.691+07:00 TRACE 23712 --- [bank-account] [           main] org.hibernate.orm.jdbc.bind              : binding parameter (2:NUMERIC) <- [500000]
+2026-11-11T17:17:44.694+07:00 TRACE 23712 --- [bank-account] [           main] org.hibernate.orm.jdbc.bind              : binding parameter (3:VARCHAR) <- [TK5d5689325]
+2026-11-11T17:17:44.694+07:00 TRACE 23712 --- [bank-account] [           main] org.hibernate.orm.jdbc.bind              : binding parameter (4:BIGINT) <- [39]
+2026-11-11T17:17:44.694+07:00 DEBUG 23712 --- [bank-account] [           main] org.hibernate.SQL                        : select tke1_0.ma_tk,tke1_0.ma_kh,tke1_0.so_du,tke1_0.so_tk from tai_khoan tke1_0 where tke1_0.ma_kh=? and tke1_0.so_du>=?
+Hibernate: select tke1_0.ma_tk,tke1_0.ma_kh,tke1_0.so_du,tke1_0.so_tk from tai_khoan tke1_0 where tke1_0.ma_kh=? and tke1_0.so_du>=?
+2026-11-11T17:17:44.694+07:00 TRACE 23712 --- [bank-account] [           main] org.hibernate.orm.jdbc.bind              : binding parameter (1:BIGINT) <- [73]
+2026-11-11T17:17:44.694+07:00 TRACE 23712 --- [bank-account] [           main] org.hibernate.orm.jdbc.bind              : binding parameter (2:NUMERIC) <- [300000.00]
+2026-11-11T17:17:44.698+07:00 DEBUG 23712 --- [bank-account] [           main] org.hibernate.SQL                        : select tke1_0.ma_tk,tke1_0.ma_kh,tke1_0.so_du,tke1_0.so_tk from tai_khoan tke1_0 where tke1_0.ma_kh=? order by tke1_0.so_du desc fetch first ? rows only
+Hibernate: select tke1_0.ma_tk,tke1_0.ma_kh,tke1_0.so_du,tke1_0.so_tk from tai_khoan tke1_0 where tke1_0.ma_kh=? order by tke1_0.so_du desc fetch first ? rows only
+2026-11-11T17:17:44.698+07:00 TRACE 23712 --- [bank-account] [           main] org.hibernate.orm.jdbc.bind              : binding parameter (1:BIGINT) <- [73]
+2026-11-11T17:17:44.698+07:00 TRACE 23712 --- [bank-account] [           main] org.hibernate.orm.jdbc.bind              : binding parameter (2:INTEGER) <- [2]
+2026-11-11T17:17:44.726+07:00 DEBUG 23712 --- [bank-account] [           main] org.hibernate.SQL                        : select count(*) from tai_khoan tke1_0 where tke1_0.ma_kh=?
+Hibernate: select count(*) from tai_khoan tke1_0 where tke1_0.ma_kh=?
+2026-11-11T17:17:44.726+07:00 TRACE 23712 --- [bank-account] [           main] org.hibernate.orm.jdbc.bind              : binding parameter (1:BIGINT) <- [73]
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 9.239 s -- in com.example.bank_account.TaiKhoanEntityGiaoDichRepositoryTest
+[INFO] Running com.example.bank_account.TaiKhoanEntityServiceTest
+2026-11-11T17:17:44.753+07:00  INFO 23712 --- [bank-account] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [com.example.bank_account.TaiKhoanEntityServiceTest]: TaiKhoanEntityServiceTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-11-11T17:17:44.754+07:00  INFO 23712 --- [bank-account] [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration com.example.bank_account.BankAccountApplication for test class com.example.bank_account.TaiKhoanEntityServiceTest
+2026-11-11T17:17:44.758+07:00  INFO 23712 --- [bank-account] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [com.example.bank_account.TaiKhoanEntityServiceTest]: TaiKhoanEntityServiceTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-11-11T17:17:44.760+07:00  INFO 23712 --- [bank-account] [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration com.example.bank_account.BankAccountApplication for test class com.example.bank_account.TaiKhoanEntityServiceTest
+2026-11-11T17:17:44.768+07:00 DEBUG 23712 --- [bank-account] [           main] org.hibernate.SQL                        : select khach_hang_seq.nextval
+Hibernate: select khach_hang_seq.nextval
+2026-11-11T17:17:44.835+07:00 DEBUG 23712 --- [bank-account] [           main] org.hibernate.SQL                        : select tai_khoan_seq.nextval
+Hibernate: select tai_khoan_seq.nextval
+2026-11-11T17:17:44.835+07:00 DEBUG 23712 --- [bank-account] [           main] org.hibernate.SQL                        : insert into khach_hang (email,ho_ten,ma_kh) values (?,?,?)
+Hibernate: insert into khach_hang (email,ho_ten,ma_kh) values (?,?,?)
+2026-11-11T17:17:44.835+07:00 TRACE 23712 --- [bank-account] [           main] org.hibernate.orm.jdbc.bind              : binding parameter (1:VARCHAR) <- [service-9598f7b0-117e-44cf-a452-576c171a3ac7@example.com]
+2026-11-11T17:17:44.835+07:00 TRACE 23712 --- [bank-account] [           main] org.hibernate.orm.jdbc.bind              : binding parameter (2:VARCHAR) <- [Nguyen Van Service]
+2026-11-11T17:17:44.835+07:00 TRACE 23712 --- [bank-account] [           main] org.hibernate.orm.jdbc.bind              : binding parameter (3:BIGINT) <- [74]
+2026-11-11T17:17:44.835+07:00 DEBUG 23712 --- [bank-account] [           main] org.hibernate.SQL                        : insert into tai_khoan (ma_kh,so_du,so_tk,ma_tk) values (?,?,?,?)
+Hibernate: insert into tai_khoan (ma_kh,so_du,so_tk,ma_tk) values (?,?,?,?)
+2026-11-11T17:17:44.835+07:00 TRACE 23712 --- [bank-account] [           main] org.hibernate.orm.jdbc.bind              : binding parameter (1:BIGINT) <- [74]
+2026-11-11T17:17:44.835+07:00 TRACE 23712 --- [bank-account] [           main] org.hibernate.orm.jdbc.bind              : binding parameter (2:NUMERIC) <- [500000.00]
+2026-11-11T17:17:44.835+07:00 TRACE 23712 --- [bank-account] [           main] org.hibernate.orm.jdbc.bind              : binding parameter (3:VARCHAR) <- [TKb96f912956]
+2026-11-11T17:17:44.835+07:00 TRACE 23712 --- [bank-account] [           main] org.hibernate.orm.jdbc.bind              : binding parameter (4:BIGINT) <- [40]
+2026-11-11T17:17:44.835+07:00 DEBUG 23712 --- [bank-account] [           main] org.hibernate.SQL                        : select giao_dich_seq.nextval
+Hibernate: select giao_dich_seq.nextval
+2026-11-11T17:17:44.835+07:00 DEBUG 23712 --- [bank-account] [           main] org.hibernate.SQL                        : insert into giao_dich (loai_gd,so_tien,ma_tk_dich,ma_tk_nguon,thoi_gian,ma_gd) values (?,?,?,?,?,?)
+Hibernate: insert into giao_dich (loai_gd,so_tien,ma_tk_dich,ma_tk_nguon,thoi_gian,ma_gd) values (?,?,?,?,?,?)
+2026-11-11T17:17:44.835+07:00 TRACE 23712 --- [bank-account] [           main] org.hibernate.orm.jdbc.bind              : binding parameter (1:VARCHAR) <- [MO_TK]
+2026-11-11T17:17:44.835+07:00 TRACE 23712 --- [bank-account] [           main] org.hibernate.orm.jdbc.bind              : binding parameter (2:NUMERIC) <- [500000.00]
+2026-11-11T17:17:44.835+07:00 TRACE 23712 --- [bank-account] [           main] org.hibernate.orm.jdbc.bind              : binding parameter (3:BIGINT) <- [40]
+2026-11-11T17:17:44.835+07:00 TRACE 23712 --- [bank-account] [           main] org.hibernate.orm.jdbc.bind              : binding parameter (4:BIGINT) <- [null]
+2026-11-11T17:17:44.835+07:00 TRACE 23712 --- [bank-account] [           main] org.hibernate.orm.jdbc.bind              : binding parameter (5:TIMESTAMP) <- [2026-11-11T17:17:44.835199500]
+2026-11-11T17:17:44.835+07:00 TRACE 23712 --- [bank-account] [           main] org.hibernate.orm.jdbc.bind              : binding parameter (6:BIGINT) <- [27]
+2026-11-11T17:17:44.847+07:00 DEBUG 23712 --- [bank-account] [           main] org.hibernate.SQL                        : select gde1_0.ma_gd,gde1_0.loai_gd,gde1_0.so_tien,gde1_0.ma_tk_dich,gde1_0.ma_tk_nguon,gde1_0.thoi_gian from giao_dich gde1_0 where gde1_0.ma_tk_dich=? order by gde1_0.thoi_gian desc
+Hibernate: select gde1_0.ma_gd,gde1_0.loai_gd,gde1_0.so_tien,gde1_0.ma_tk_dich,gde1_0.ma_tk_nguon,gde1_0.thoi_gian from giao_dich gde1_0 where gde1_0.ma_tk_dich=? order by gde1_0.thoi_gian desc
+2026-11-11T17:17:44.848+07:00 TRACE 23712 --- [bank-account] [           main] org.hibernate.orm.jdbc.bind              : binding parameter (1:BIGINT) <- [40]
+2026-11-11T17:17:44.861+07:00 DEBUG 23712 --- [bank-account] [           main] org.hibernate.SQL                        : select khach_hang_seq.nextval
+Hibernate: select khach_hang_seq.nextval
+2026-11-11T17:17:44.865+07:00 DEBUG 23712 --- [bank-account] [           main] org.hibernate.SQL                        : select tai_khoan_seq.nextval
+Hibernate: select tai_khoan_seq.nextval
+2026-11-11T17:17:44.867+07:00 DEBUG 23712 --- [bank-account] [           main] org.hibernate.SQL                        : insert into khach_hang (email,ho_ten,ma_kh) values (?,?,?)
+Hibernate: insert into khach_hang (email,ho_ten,ma_kh) values (?,?,?)
+2026-11-11T17:17:44.867+07:00 TRACE 23712 --- [bank-account] [           main] org.hibernate.orm.jdbc.bind              : binding parameter (1:VARCHAR) <- [transfer-7926d912-8583-4a15-b6ed-7f196f44f282@example.com]
+2026-11-11T17:17:44.867+07:00 TRACE 23712 --- [bank-account] [           main] org.hibernate.orm.jdbc.bind              : binding parameter (2:VARCHAR) <- [Nguyen Van Transfer]
+2026-11-11T17:17:44.867+07:00 TRACE 23712 --- [bank-account] [           main] org.hibernate.orm.jdbc.bind              : binding parameter (3:BIGINT) <- [75]
+2026-11-11T17:17:44.868+07:00 DEBUG 23712 --- [bank-account] [           main] org.hibernate.SQL                        : insert into tai_khoan (ma_kh,so_du,so_tk,ma_tk) values (?,?,?,?)
+Hibernate: insert into tai_khoan (ma_kh,so_du,so_tk,ma_tk) values (?,?,?,?)
+2026-11-11T17:17:44.869+07:00 TRACE 23712 --- [bank-account] [           main] org.hibernate.orm.jdbc.bind              : binding parameter (1:BIGINT) <- [75]
+2026-11-11T17:17:44.869+07:00 TRACE 23712 --- [bank-account] [           main] org.hibernate.orm.jdbc.bind              : binding parameter (2:NUMERIC) <- [1000000.00]
+2026-11-11T17:17:44.869+07:00 TRACE 23712 --- [bank-account] [           main] org.hibernate.orm.jdbc.bind              : binding parameter (3:VARCHAR) <- [TK02be50bd40]
+2026-11-11T17:17:44.869+07:00 TRACE 23712 --- [bank-account] [           main] org.hibernate.orm.jdbc.bind              : binding parameter (4:BIGINT) <- [41]
+2026-11-11T17:17:44.871+07:00 DEBUG 23712 --- [bank-account] [           main] org.hibernate.SQL                        : select giao_dich_seq.nextval
+Hibernate: select giao_dich_seq.nextval
+2026-11-11T17:17:44.873+07:00 DEBUG 23712 --- [bank-account] [           main] org.hibernate.SQL                        : insert into giao_dich (loai_gd,so_tien,ma_tk_dich,ma_tk_nguon,thoi_gian,ma_gd) values (?,?,?,?,?,?)
+Hibernate: insert into giao_dich (loai_gd,so_tien,ma_tk_dich,ma_tk_nguon,thoi_gian,ma_gd) values (?,?,?,?,?,?)
+2026-11-11T17:17:44.873+07:00 TRACE 23712 --- [bank-account] [           main] org.hibernate.orm.jdbc.bind              : binding parameter (1:VARCHAR) <- [MO_TK]
+2026-11-11T17:17:44.873+07:00 TRACE 23712 --- [bank-account] [           main] org.hibernate.orm.jdbc.bind              : binding parameter (2:NUMERIC) <- [1000000.00]
+2026-11-11T17:17:44.873+07:00 TRACE 23712 --- [bank-account] [           main] org.hibernate.orm.jdbc.bind              : binding parameter (3:BIGINT) <- [41]
+2026-11-11T17:17:44.873+07:00 TRACE 23712 --- [bank-account] [           main] org.hibernate.orm.jdbc.bind              : binding parameter (4:BIGINT) <- [null]
+2026-11-11T17:17:44.873+07:00 TRACE 23712 --- [bank-account] [           main] org.hibernate.orm.jdbc.bind              : binding parameter (5:TIMESTAMP) <- [2026-11-11T17:17:44.873048]
+2026-11-11T17:17:44.873+07:00 TRACE 23712 --- [bank-account] [           main] org.hibernate.orm.jdbc.bind              : binding parameter (6:BIGINT) <- [28]
+2026-11-11T17:17:44.876+07:00 DEBUG 23712 --- [bank-account] [           main] org.hibernate.SQL                        : select tai_khoan_seq.nextval
+Hibernate: select tai_khoan_seq.nextval
+2026-11-11T17:17:44.878+07:00 DEBUG 23712 --- [bank-account] [           main] org.hibernate.SQL                        : insert into tai_khoan (ma_kh,so_du,so_tk,ma_tk) values (?,?,?,?)
+Hibernate: insert into tai_khoan (ma_kh,so_du,so_tk,ma_tk) values (?,?,?,?)
+2026-11-11T17:17:44.879+07:00 TRACE 23712 --- [bank-account] [           main] org.hibernate.orm.jdbc.bind              : binding parameter (1:BIGINT) <- [75]
+2026-11-11T17:17:44.879+07:00 TRACE 23712 --- [bank-account] [           main] org.hibernate.orm.jdbc.bind              : binding parameter (2:NUMERIC) <- [500000.00]
+2026-11-11T17:17:44.879+07:00 TRACE 23712 --- [bank-account] [           main] org.hibernate.orm.jdbc.bind              : binding parameter (3:VARCHAR) <- [TK4cdd3221cd]
+2026-11-11T17:17:44.879+07:00 TRACE 23712 --- [bank-account] [           main] org.hibernate.orm.jdbc.bind              : binding parameter (4:BIGINT) <- [42]
+2026-11-11T17:17:44.880+07:00 DEBUG 23712 --- [bank-account] [           main] org.hibernate.SQL                        : select giao_dich_seq.nextval
+Hibernate: select giao_dich_seq.nextval
+2026-11-11T17:17:44.883+07:00 DEBUG 23712 --- [bank-account] [           main] org.hibernate.SQL                        : insert into giao_dich (loai_gd,so_tien,ma_tk_dich,ma_tk_nguon,thoi_gian,ma_gd) values (?,?,?,?,?,?)
+Hibernate: insert into giao_dich (loai_gd,so_tien,ma_tk_dich,ma_tk_nguon,thoi_gian,ma_gd) values (?,?,?,?,?,?)
+2026-11-11T17:17:44.883+07:00 TRACE 23712 --- [bank-account] [           main] org.hibernate.orm.jdbc.bind              : binding parameter (1:VARCHAR) <- [MO_TK]
+2026-11-11T17:17:44.883+07:00 TRACE 23712 --- [bank-account] [           main] org.hibernate.orm.jdbc.bind              : binding parameter (2:NUMERIC) <- [500000.00]
+2026-11-11T17:17:44.883+07:00 TRACE 23712 --- [bank-account] [           main] org.hibernate.orm.jdbc.bind              : binding parameter (3:BIGINT) <- [42]
+2026-11-11T17:17:44.883+07:00 TRACE 23712 --- [bank-account] [           main] org.hibernate.orm.jdbc.bind              : binding parameter (4:BIGINT) <- [null]
+2026-11-11T17:17:44.883+07:00 TRACE 23712 --- [bank-account] [           main] org.hibernate.orm.jdbc.bind              : binding parameter (5:TIMESTAMP) <- [2026-11-11T17:17:44.882175200]
+2026-11-11T17:17:44.883+07:00 TRACE 23712 --- [bank-account] [           main] org.hibernate.orm.jdbc.bind              : binding parameter (6:BIGINT) <- [29]
+2026-11-11T17:17:44.890+07:00 DEBUG 23712 --- [bank-account] [           main] org.hibernate.SQL                        : select giao_dich_seq.nextval
+Hibernate: select giao_dich_seq.nextval
+2026-11-11T17:17:44.894+07:00 DEBUG 23712 --- [bank-account] [           main] org.hibernate.SQL                        : insert into giao_dich (loai_gd,so_tien,ma_tk_dich,ma_tk_nguon,thoi_gian,ma_gd) values (?,?,?,?,?,?)
+Hibernate: insert into giao_dich (loai_gd,so_tien,ma_tk_dich,ma_tk_nguon,thoi_gian,ma_gd) values (?,?,?,?,?,?)
+2026-11-11T17:17:44.894+07:00 TRACE 23712 --- [bank-account] [           main] org.hibernate.orm.jdbc.bind              : binding parameter (1:VARCHAR) <- [CHUYEN_TIEN]
+2026-11-11T17:17:44.894+07:00 TRACE 23712 --- [bank-account] [           main] org.hibernate.orm.jdbc.bind              : binding parameter (2:NUMERIC) <- [200000.00]
+2026-11-11T17:17:44.894+07:00 TRACE 23712 --- [bank-account] [           main] org.hibernate.orm.jdbc.bind              : binding parameter (3:BIGINT) <- [42]
+2026-11-11T17:17:44.894+07:00 TRACE 23712 --- [bank-account] [           main] org.hibernate.orm.jdbc.bind              : binding parameter (4:BIGINT) <- [41]
+2026-11-11T17:17:44.895+07:00 TRACE 23712 --- [bank-account] [           main] org.hibernate.orm.jdbc.bind              : binding parameter (5:TIMESTAMP) <- [2026-11-11T17:17:44.892069600]
+2026-11-11T17:17:44.895+07:00 TRACE 23712 --- [bank-account] [           main] org.hibernate.orm.jdbc.bind              : binding parameter (6:BIGINT) <- [30]
+2026-11-11T17:17:44.904+07:00 DEBUG 23712 --- [bank-account] [           main] org.hibernate.SQL                        : update tai_khoan set ma_kh=?,so_du=?,so_tk=? where ma_tk=?
+Hibernate: update tai_khoan set ma_kh=?,so_du=?,so_tk=? where ma_tk=?
+2026-11-11T17:17:44.905+07:00 TRACE 23712 --- [bank-account] [           main] org.hibernate.orm.jdbc.bind              : binding parameter (1:BIGINT) <- [75]
+2026-11-11T17:17:44.905+07:00 TRACE 23712 --- [bank-account] [           main] org.hibernate.orm.jdbc.bind              : binding parameter (2:NUMERIC) <- [800000.00]
+2026-11-11T17:17:44.905+07:00 TRACE 23712 --- [bank-account] [           main] org.hibernate.orm.jdbc.bind              : binding parameter (3:VARCHAR) <- [TK02be50bd40]
+2026-11-11T17:17:44.905+07:00 TRACE 23712 --- [bank-account] [           main] org.hibernate.orm.jdbc.bind              : binding parameter (4:BIGINT) <- [41]
+2026-11-11T17:17:44.908+07:00 DEBUG 23712 --- [bank-account] [           main] org.hibernate.SQL                        : update tai_khoan set ma_kh=?,so_du=?,so_tk=? where ma_tk=?
+Hibernate: update tai_khoan set ma_kh=?,so_du=?,so_tk=? where ma_tk=?
+2026-11-11T17:17:44.908+07:00 TRACE 23712 --- [bank-account] [           main] org.hibernate.orm.jdbc.bind              : binding parameter (1:BIGINT) <- [75]
+2026-11-11T17:17:44.908+07:00 TRACE 23712 --- [bank-account] [           main] org.hibernate.orm.jdbc.bind              : binding parameter (2:NUMERIC) <- [700000.00]
+2026-11-11T17:17:44.908+07:00 TRACE 23712 --- [bank-account] [           main] org.hibernate.orm.jdbc.bind              : binding parameter (3:VARCHAR) <- [TK4cdd3221cd]
+2026-11-11T17:17:44.908+07:00 TRACE 23712 --- [bank-account] [           main] org.hibernate.orm.jdbc.bind              : binding parameter (4:BIGINT) <- [42]
+2026-11-11T17:17:44.912+07:00 DEBUG 23712 --- [bank-account] [           main] org.hibernate.SQL                        : select tke1_0.ma_tk,tke1_0.ma_kh,tke1_0.so_du,tke1_0.so_tk from tai_khoan tke1_0 where tke1_0.ma_tk=?
+Hibernate: select tke1_0.ma_tk,tke1_0.ma_kh,tke1_0.so_du,tke1_0.so_tk from tai_khoan tke1_0 where tke1_0.ma_tk=?
+2026-11-11T17:17:44.912+07:00 TRACE 23712 --- [bank-account] [           main] org.hibernate.orm.jdbc.bind              : binding parameter (1:BIGINT) <- [41]
+2026-11-11T17:17:44.918+07:00 DEBUG 23712 --- [bank-account] [           main] org.hibernate.SQL                        : select tke1_0.ma_tk,tke1_0.ma_kh,tke1_0.so_du,tke1_0.so_tk from tai_khoan tke1_0 where tke1_0.ma_tk=?
+Hibernate: select tke1_0.ma_tk,tke1_0.ma_kh,tke1_0.so_du,tke1_0.so_tk from tai_khoan tke1_0 where tke1_0.ma_tk=?
+2026-11-11T17:17:44.918+07:00 TRACE 23712 --- [bank-account] [           main] org.hibernate.orm.jdbc.bind              : binding parameter (1:BIGINT) <- [42]
+2026-11-11T17:17:44.924+07:00 DEBUG 23712 --- [bank-account] [           main] org.hibernate.SQL                        : select gde1_0.ma_gd,gde1_0.loai_gd,gde1_0.so_tien,gde1_0.ma_tk_dich,gde1_0.ma_tk_nguon,gde1_0.thoi_gian from giao_dich gde1_0 where gde1_0.ma_tk_nguon=? order by gde1_0.thoi_gian desc
+Hibernate: select gde1_0.ma_gd,gde1_0.loai_gd,gde1_0.so_tien,gde1_0.ma_tk_dich,gde1_0.ma_tk_nguon,gde1_0.thoi_gian from giao_dich gde1_0 where gde1_0.ma_tk_nguon=? order by gde1_0.thoi_gian desc
+2026-11-11T17:17:44.924+07:00 TRACE 23712 --- [bank-account] [           main] org.hibernate.orm.jdbc.bind              : binding parameter (1:BIGINT) <- [41]
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.216 s -- in com.example.bank_account.TaiKhoanEntityServiceTest
+[INFO] Running com.example.bank_account.TransactionOracleTest
+2026-11-11T17:17:44.967+07:00  INFO 23712 --- [bank-account] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [com.example.bank_account.TransactionOracleTest]: TransactionOracleTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-11-11T17:17:44.968+07:00  INFO 23712 --- [bank-account] [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration com.example.bank_account.BankAccountApplication for test class com.example.bank_account.TransactionOracleTest
+2026-11-11T17:17:44.969+07:00  INFO 23712 --- [bank-account] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [com.example.bank_account.TransactionOracleTest]: TransactionOracleTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-11-11T17:17:44.970+07:00  INFO 23712 --- [bank-account] [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration com.example.bank_account.BankAccountApplication for test class com.example.bank_account.TransactionOracleTest
+2026-11-11T17:17:44.978+07:00 DEBUG 23712 --- [bank-account] [           main] org.hibernate.SQL                        : select khach_hang_seq.nextval
+Hibernate: select khach_hang_seq.nextval
+2026-11-11T17:17:44.980+07:00 DEBUG 23712 --- [bank-account] [           main] org.hibernate.SQL                        : select tai_khoan_seq.nextval
+Hibernate: select tai_khoan_seq.nextval
+2026-11-11T17:17:44.982+07:00 DEBUG 23712 --- [bank-account] [           main] org.hibernate.SQL                        : select tai_khoan_seq.nextval
+Hibernate: select tai_khoan_seq.nextval
+2026-11-11T17:17:44.984+07:00 DEBUG 23712 --- [bank-account] [           main] org.hibernate.SQL                        : insert into khach_hang (email,ho_ten,ma_kh) values (?,?,?)
+Hibernate: insert into khach_hang (email,ho_ten,ma_kh) values (?,?,?)
+2026-11-11T17:17:44.984+07:00 TRACE 23712 --- [bank-account] [           main] org.hibernate.orm.jdbc.bind              : binding parameter (1:VARCHAR) <- [tx-4e80242ed2d1@epass.com]
+2026-11-11T17:17:44.984+07:00 TRACE 23712 --- [bank-account] [           main] org.hibernate.orm.jdbc.bind              : binding parameter (2:VARCHAR) <- [pau]
+2026-11-11T17:17:44.984+07:00 TRACE 23712 --- [bank-account] [           main] org.hibernate.orm.jdbc.bind              : binding parameter (3:BIGINT) <- [76]
+2026-11-11T17:17:44.985+07:00 DEBUG 23712 --- [bank-account] [           main] org.hibernate.SQL                        : insert into tai_khoan (ma_kh,so_du,so_tk,ma_tk) values (?,?,?,?)
+Hibernate: insert into tai_khoan (ma_kh,so_du,so_tk,ma_tk) values (?,?,?,?)
+2026-11-11T17:17:44.986+07:00 TRACE 23712 --- [bank-account] [           main] org.hibernate.orm.jdbc.bind              : binding parameter (1:BIGINT) <- [76]
+2026-11-11T17:17:44.986+07:00 TRACE 23712 --- [bank-account] [           main] org.hibernate.orm.jdbc.bind              : binding parameter (2:NUMERIC) <- [1000000.00]
+2026-11-11T17:17:44.986+07:00 TRACE 23712 --- [bank-account] [           main] org.hibernate.orm.jdbc.bind              : binding parameter (3:VARCHAR) <- [TK4e80242ed2d1A]
+2026-11-11T17:17:44.986+07:00 TRACE 23712 --- [bank-account] [           main] org.hibernate.orm.jdbc.bind              : binding parameter (4:BIGINT) <- [43]
+2026-11-11T17:17:44.987+07:00 DEBUG 23712 --- [bank-account] [           main] org.hibernate.SQL                        : insert into tai_khoan (ma_kh,so_du,so_tk,ma_tk) values (?,?,?,?)
+Hibernate: insert into tai_khoan (ma_kh,so_du,so_tk,ma_tk) values (?,?,?,?)
+2026-11-11T17:17:44.987+07:00 TRACE 23712 --- [bank-account] [           main] org.hibernate.orm.jdbc.bind              : binding parameter (1:BIGINT) <- [76]
+2026-11-11T17:17:44.987+07:00 TRACE 23712 --- [bank-account] [           main] org.hibernate.orm.jdbc.bind              : binding parameter (2:NUMERIC) <- [500000.00]
+2026-11-11T17:17:44.987+07:00 TRACE 23712 --- [bank-account] [           main] org.hibernate.orm.jdbc.bind              : binding parameter (3:VARCHAR) <- [TK4e80242ed2d1B]
+2026-11-11T17:17:44.987+07:00 TRACE 23712 --- [bank-account] [           main] org.hibernate.orm.jdbc.bind              : binding parameter (4:BIGINT) <- [44]
+2026-11-11T17:17:44.989+07:00 DEBUG 23712 --- [bank-account] [           main] org.hibernate.SQL                        : select tke1_0.ma_tk,tke1_0.ma_kh,tke1_0.so_du,tke1_0.so_tk from tai_khoan tke1_0 where tke1_0.ma_tk=?
+Hibernate: select tke1_0.ma_tk,tke1_0.ma_kh,tke1_0.so_du,tke1_0.so_tk from tai_khoan tke1_0 where tke1_0.ma_tk=?
+2026-11-11T17:17:44.989+07:00 TRACE 23712 --- [bank-account] [           main] org.hibernate.orm.jdbc.bind              : binding parameter (1:BIGINT) <- [43]
+2026-11-11T17:17:44.993+07:00 DEBUG 23712 --- [bank-account] [           main] org.hibernate.SQL                        : select tke1_0.ma_tk,tke1_0.ma_kh,tke1_0.so_du,tke1_0.so_tk from tai_khoan tke1_0 where tke1_0.ma_tk=?
+Hibernate: select tke1_0.ma_tk,tke1_0.ma_kh,tke1_0.so_du,tke1_0.so_tk from tai_khoan tke1_0 where tke1_0.ma_tk=?
+2026-11-11T17:17:44.993+07:00 TRACE 23712 --- [bank-account] [           main] org.hibernate.orm.jdbc.bind              : binding parameter (1:BIGINT) <- [44]
+2026-11-11T17:17:44.993+07:00 DEBUG 23712 --- [bank-account] [           main] org.hibernate.SQL                        : select giao_dich_seq.nextval
+Hibernate: select giao_dich_seq.nextval
+2026-11-11T17:17:44.997+07:00 DEBUG 23712 --- [bank-account] [           main] org.hibernate.SQL                        : insert into giao_dich (loai_gd,so_tien,ma_tk_dich,ma_tk_nguon,thoi_gian,ma_gd) values (?,?,?,?,?,?)
+Hibernate: insert into giao_dich (loai_gd,so_tien,ma_tk_dich,ma_tk_nguon,thoi_gian,ma_gd) values (?,?,?,?,?,?)
+2026-11-11T17:17:44.997+07:00 TRACE 23712 --- [bank-account] [           main] org.hibernate.orm.jdbc.bind              : binding parameter (1:VARCHAR) <- [CHUYEN_TIEN]
+2026-11-11T17:17:44.997+07:00 TRACE 23712 --- [bank-account] [           main] org.hibernate.orm.jdbc.bind              : binding parameter (2:NUMERIC) <- [200000.00]
+2026-11-11T17:17:44.997+07:00 TRACE 23712 --- [bank-account] [           main] org.hibernate.orm.jdbc.bind              : binding parameter (3:BIGINT) <- [44]
+2026-11-11T17:17:44.997+07:00 TRACE 23712 --- [bank-account] [           main] org.hibernate.orm.jdbc.bind              : binding parameter (4:BIGINT) <- [43]
+2026-11-11T17:17:44.997+07:00 TRACE 23712 --- [bank-account] [           main] org.hibernate.orm.jdbc.bind              : binding parameter (5:TIMESTAMP) <- [2026-11-11T17:17:44.996995200]
+2026-11-11T17:17:44.997+07:00 TRACE 23712 --- [bank-account] [           main] org.hibernate.orm.jdbc.bind              : binding parameter (6:BIGINT) <- [31]
+2026-11-11T17:17:44.998+07:00 DEBUG 23712 --- [bank-account] [           main] org.hibernate.SQL                        : update tai_khoan set ma_kh=?,so_du=?,so_tk=? where ma_tk=?
+Hibernate: update tai_khoan set ma_kh=?,so_du=?,so_tk=? where ma_tk=?
+2026-11-11T17:17:44.998+07:00 TRACE 23712 --- [bank-account] [           main] org.hibernate.orm.jdbc.bind              : binding parameter (1:BIGINT) <- [76]
+2026-11-11T17:17:44.998+07:00 TRACE 23712 --- [bank-account] [           main] org.hibernate.orm.jdbc.bind              : binding parameter (2:NUMERIC) <- [800000.00]
+2026-11-11T17:17:44.998+07:00 TRACE 23712 --- [bank-account] [           main] org.hibernate.orm.jdbc.bind              : binding parameter (3:VARCHAR) <- [TK4e80242ed2d1A]
+2026-11-11T17:17:44.998+07:00 TRACE 23712 --- [bank-account] [           main] org.hibernate.orm.jdbc.bind              : binding parameter (4:BIGINT) <- [43]
+2026-11-11T17:17:45.000+07:00 DEBUG 23712 --- [bank-account] [           main] org.hibernate.SQL                        : update tai_khoan set ma_kh=?,so_du=?,so_tk=? where ma_tk=?
+Hibernate: update tai_khoan set ma_kh=?,so_du=?,so_tk=? where ma_tk=?
+2026-11-11T17:17:45.001+07:00 TRACE 23712 --- [bank-account] [           main] org.hibernate.orm.jdbc.bind              : binding parameter (1:BIGINT) <- [76]
+2026-11-11T17:17:45.001+07:00 TRACE 23712 --- [bank-account] [           main] org.hibernate.orm.jdbc.bind              : binding parameter (2:NUMERIC) <- [700000.00]
+2026-11-11T17:17:45.001+07:00 TRACE 23712 --- [bank-account] [           main] org.hibernate.orm.jdbc.bind              : binding parameter (3:VARCHAR) <- [TK4e80242ed2d1B]
+2026-11-11T17:17:45.001+07:00 TRACE 23712 --- [bank-account] [           main] org.hibernate.orm.jdbc.bind              : binding parameter (4:BIGINT) <- [44]
+2026-11-11T17:17:45.005+07:00 DEBUG 23712 --- [bank-account] [           main] org.hibernate.SQL                        : select gde1_0.ma_gd,gde1_0.loai_gd,gde1_0.so_tien,gde1_0.ma_tk_dich,gde1_0.ma_tk_nguon,gde1_0.thoi_gian from giao_dich gde1_0 where gde1_0.ma_gd=?
+Hibernate: select gde1_0.ma_gd,gde1_0.loai_gd,gde1_0.so_tien,gde1_0.ma_tk_dich,gde1_0.ma_tk_nguon,gde1_0.thoi_gian from giao_dich gde1_0 where gde1_0.ma_gd=?
+2026-11-11T17:17:45.005+07:00 TRACE 23712 --- [bank-account] [           main] org.hibernate.orm.jdbc.bind              : binding parameter (1:BIGINT) <- [31]
+2026-11-11T17:17:45.009+07:00 DEBUG 23712 --- [bank-account] [           main] org.hibernate.SQL                        : select tke1_0.ma_tk,tke1_0.ma_kh,tke1_0.so_du,tke1_0.so_tk from tai_khoan tke1_0 where tke1_0.ma_tk=?
+Hibernate: select tke1_0.ma_tk,tke1_0.ma_kh,tke1_0.so_du,tke1_0.so_tk from tai_khoan tke1_0 where tke1_0.ma_tk=?
+2026-11-11T17:17:45.009+07:00 TRACE 23712 --- [bank-account] [           main] org.hibernate.orm.jdbc.bind              : binding parameter (1:BIGINT) <- [43]
+2026-11-11T17:17:45.011+07:00 DEBUG 23712 --- [bank-account] [           main] org.hibernate.SQL                        : select tke1_0.ma_tk,tke1_0.ma_kh,tke1_0.so_du,tke1_0.so_tk from tai_khoan tke1_0 where tke1_0.ma_tk=?
+Hibernate: select tke1_0.ma_tk,tke1_0.ma_kh,tke1_0.so_du,tke1_0.so_tk from tai_khoan tke1_0 where tke1_0.ma_tk=?
+2026-11-11T17:17:45.011+07:00 TRACE 23712 --- [bank-account] [           main] org.hibernate.orm.jdbc.bind              : binding parameter (1:BIGINT) <- [44]
+2026-11-11T17:17:45.014+07:00 DEBUG 23712 --- [bank-account] [           main] org.hibernate.SQL                        : select tke1_0.ma_tk,tke1_0.ma_kh,tke1_0.so_du,tke1_0.so_tk from tai_khoan tke1_0 where tke1_0.ma_tk=?
+Hibernate: select tke1_0.ma_tk,tke1_0.ma_kh,tke1_0.so_du,tke1_0.so_tk from tai_khoan tke1_0 where tke1_0.ma_tk=?
+2026-11-11T17:17:45.014+07:00 TRACE 23712 --- [bank-account] [           main] org.hibernate.orm.jdbc.bind              : binding parameter (1:BIGINT) <- [43]
+2026-11-11T17:17:45.016+07:00 DEBUG 23712 --- [bank-account] [           main] org.hibernate.SQL                        : select tke1_0.ma_tk,tke1_0.ma_kh,tke1_0.so_du,tke1_0.so_tk from tai_khoan tke1_0 where tke1_0.ma_tk=?
+Hibernate: select tke1_0.ma_tk,tke1_0.ma_kh,tke1_0.so_du,tke1_0.so_tk from tai_khoan tke1_0 where tke1_0.ma_tk=?
+2026-11-11T17:17:45.017+07:00 TRACE 23712 --- [bank-account] [           main] org.hibernate.orm.jdbc.bind              : binding parameter (1:BIGINT) <- [44]
+2026-11-11T17:17:45.019+07:00 DEBUG 23712 --- [bank-account] [           main] org.hibernate.SQL                        : select tke1_0.ma_tk,tke1_0.ma_kh,tke1_0.so_du,tke1_0.so_tk from tai_khoan tke1_0 where tke1_0.ma_tk=?
+Hibernate: select tke1_0.ma_tk,tke1_0.ma_kh,tke1_0.so_du,tke1_0.so_tk from tai_khoan tke1_0 where tke1_0.ma_tk=?
+2026-11-11T17:17:45.019+07:00 TRACE 23712 --- [bank-account] [           main] org.hibernate.orm.jdbc.bind              : binding parameter (1:BIGINT) <- [43]
+2026-11-11T17:17:45.021+07:00 DEBUG 23712 --- [bank-account] [           main] org.hibernate.SQL                        : select tke1_0.ma_tk,tke1_0.ma_kh,tke1_0.so_du,tke1_0.so_tk from tai_khoan tke1_0 where tke1_0.ma_tk=?
+Hibernate: select tke1_0.ma_tk,tke1_0.ma_kh,tke1_0.so_du,tke1_0.so_tk from tai_khoan tke1_0 where tke1_0.ma_tk=?
+2026-11-11T17:17:45.021+07:00 TRACE 23712 --- [bank-account] [           main] org.hibernate.orm.jdbc.bind              : binding parameter (1:BIGINT) <- [44]
+2026-11-11T17:17:45.023+07:00 DEBUG 23712 --- [bank-account] [           main] org.hibernate.SQL                        : select gde1_0.ma_gd,gde1_0.loai_gd,gde1_0.so_tien,gde1_0.ma_tk_dich,gde1_0.ma_tk_nguon,gde1_0.thoi_gian from giao_dich gde1_0 where gde1_0.ma_tk_nguon=? order by gde1_0.thoi_gian desc
+Hibernate: select gde1_0.ma_gd,gde1_0.loai_gd,gde1_0.so_tien,gde1_0.ma_tk_dich,gde1_0.ma_tk_nguon,gde1_0.thoi_gian from giao_dich gde1_0 where gde1_0.ma_tk_nguon=? order by gde1_0.thoi_gian desc
+2026-11-11T17:17:45.023+07:00 TRACE 23712 --- [bank-account] [           main] org.hibernate.orm.jdbc.bind              : binding parameter (1:BIGINT) <- [43]
+2026-11-11T17:17:45.032+07:00 DEBUG 23712 --- [bank-account] [           main] org.hibernate.SQL                        : delete from giao_dich where ma_gd=?
+Hibernate: delete from giao_dich where ma_gd=?
+2026-11-11T17:17:45.032+07:00 TRACE 23712 --- [bank-account] [           main] org.hibernate.orm.jdbc.bind              : binding parameter (1:BIGINT) <- [31]
+2026-11-11T17:17:45.038+07:00 DEBUG 23712 --- [bank-account] [           main] org.hibernate.SQL                        : select tke1_0.ma_tk,tke1_0.ma_kh,tke1_0.so_du,tke1_0.so_tk from tai_khoan tke1_0 where tke1_0.ma_tk=?
+Hibernate: select tke1_0.ma_tk,tke1_0.ma_kh,tke1_0.so_du,tke1_0.so_tk from tai_khoan tke1_0 where tke1_0.ma_tk=?
+2026-11-11T17:17:45.039+07:00 TRACE 23712 --- [bank-account] [           main] org.hibernate.orm.jdbc.bind              : binding parameter (1:BIGINT) <- [43]
+2026-11-11T17:17:45.041+07:00 DEBUG 23712 --- [bank-account] [           main] org.hibernate.SQL                        : select tke1_0.ma_tk,tke1_0.ma_kh,tke1_0.so_du,tke1_0.so_tk from tai_khoan tke1_0 where tke1_0.ma_tk=?
+Hibernate: select tke1_0.ma_tk,tke1_0.ma_kh,tke1_0.so_du,tke1_0.so_tk from tai_khoan tke1_0 where tke1_0.ma_tk=?
+2026-11-11T17:17:45.041+07:00 TRACE 23712 --- [bank-account] [           main] org.hibernate.orm.jdbc.bind              : binding parameter (1:BIGINT) <- [44]
+2026-11-11T17:17:45.043+07:00 DEBUG 23712 --- [bank-account] [           main] org.hibernate.SQL                        : delete from tai_khoan where ma_tk=?
+Hibernate: delete from tai_khoan where ma_tk=?
+2026-11-11T17:17:45.043+07:00 TRACE 23712 --- [bank-account] [           main] org.hibernate.orm.jdbc.bind              : binding parameter (1:BIGINT) <- [43]
+2026-11-11T17:17:45.045+07:00 DEBUG 23712 --- [bank-account] [           main] org.hibernate.SQL                        : delete from tai_khoan where ma_tk=?
+Hibernate: delete from tai_khoan where ma_tk=?
+2026-11-11T17:17:45.046+07:00 TRACE 23712 --- [bank-account] [           main] org.hibernate.orm.jdbc.bind              : binding parameter (1:BIGINT) <- [44]
+2026-11-11T17:17:45.048+07:00 DEBUG 23712 --- [bank-account] [           main] org.hibernate.SQL                        : select khe1_0.ma_kh,khe1_0.email,khe1_0.ho_ten from khach_hang khe1_0 where khe1_0.ma_kh=?
+Hibernate: select khe1_0.ma_kh,khe1_0.email,khe1_0.ho_ten from khach_hang khe1_0 where khe1_0.ma_kh=?
+2026-11-11T17:17:45.048+07:00 TRACE 23712 --- [bank-account] [           main] org.hibernate.orm.jdbc.bind              : binding parameter (1:BIGINT) <- [76]
+2026-11-11T17:17:45.055+07:00 DEBUG 23712 --- [bank-account] [           main] org.hibernate.SQL                        : delete from khach_hang where ma_kh=?
+Hibernate: delete from khach_hang where ma_kh=?
+2026-11-11T17:17:45.055+07:00 TRACE 23712 --- [bank-account] [           main] org.hibernate.orm.jdbc.bind              : binding parameter (1:BIGINT) <- [76]
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.097 s -- in com.example.bank_account.TransactionOracleTest
+[INFO] 
+[INFO] Results:
+[INFO] 
+[INFO] Tests run: 7, Failures: 0, Errors: 0, Skipped: 0
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  39.717 s
+[INFO] Finished at: 2026-11-11T17:17:45+07:00
+[INFO] ------------------------------------------------------------------------

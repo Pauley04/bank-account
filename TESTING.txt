@@ -1,0 +1,28 @@
+KIEM THU BAI THUC HANH
+
+Yeu cau: JDK 25; JAVA_HOME tro den thu muc JDK.
+
+1. Unit test va coverage (khong can Oracle):
+   mvn clean test
+
+   - *Test.java: Mockito service tests va standalone MVC exception handler tests.
+   - JaCoCo tao target/site/jacoco/index.html.
+   - Coverage chi tinh package services va cac package con, gom ca service tra cuu.
+   - Build that bai neu line coverage tang service duoi 70%.
+   - ApiErrorResponse la DTO tra loi; GlobalExceptionHandler xu ly du 7 exception trong de.
+
+2. Integration test Oracle (chay rieng khi DB da san sang):
+   Cau hinh DB_URL, DB_USERNAME, DB_PASSWORD theo application.properties.
+   mvn verify -Poracle-it
+
+   - *IT.java: cac test Spring/Oracle cu, duoc giu lai va doi ten.
+   - Profile oracle-it bat Maven Failsafe de chay nhom nay.
+   - Unit test khong thay the viec kiem chung SQL, JPA validation va transaction rollback.
+
+3. Chi chay unit test tai khoan:
+   mvn "-Dtest=TaiKhoanServiceImplTest" test
+
+4. Mo phong Oracle khong kha dung ma khong can dung dich vu Oracle:
+   mvn clean test "-Dspring.datasource.url=jdbc:oracle:thin:@127.0.0.1:1/FREEPDB1" "-Dspring.datasource.username=audit" "-Dspring.datasource.password=audit"
+
+   Lenh nay chi ghi de cau hinh trong lan chay, khong sua application.properties.
